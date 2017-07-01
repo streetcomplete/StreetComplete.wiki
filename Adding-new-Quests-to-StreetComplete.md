@@ -47,6 +47,6 @@ If you are a programmer, you can implement the quest yourself. Simply create a t
 
 Here are some hints:
 - The quests are defined in `app/src/main/java/de/westnordost/streetcomplete/quests`
-- Quests consist of a quest type definition, often a custom form and an icon icon (`res/quest_icons.svg`)
+- Quests consist of a quest type definition, often a custom form and an icon (`res/quest_icons.svg`)
 
 If not, still create a ticket. The more of the above considerations and preparational work you have already done, the easier it will be for a programmer to put this in code.
