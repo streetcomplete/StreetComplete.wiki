@@ -5,9 +5,9 @@ Do you have an idea for a new quest? Read this!
 Consider the following:
 
 ### Limitations of StreetComplete
-- Only existing elements can be extended, no elements can be added or removed.
-- The geometry of elements cannot be changed, i.e. it is not possible to split a way (currently)
-- So basically: Only tags can be edited 
+- 🌟 Only existing elements can be extended, no elements can be added or removed.
+- ✂️ The geometry of elements cannot be changed, i.e. it is not possible to split a way (currently)
+- 🏷️ So, basically: Only tags can be edited
 
 ### General guidelines
 - 🚧 **Established tags only**: No new or unestablished tags should be introduced through StreetComplete. Establishing tags must remain a community process and not be dictated by software implementation. 
