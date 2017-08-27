@@ -7,18 +7,17 @@ Do you have an idea for a new quest? Read this!
 - The geometry of elements cannot be changed, i.e. it is not possible to split a way (currently)
 - So basically: Only tags can be edited 
 
-### No false-positives
-Consider that every instance of this quest must actually be solvable by users. Sounds obvious, but the implications are that
-- the question asked must be valid for any element for which the question is asked. I.e. asking for the address of every building does not make sense because not all buildings have house numbers and those that do sometimes have the housenumber tagged as a separate node.
-- any reasonable answer the user gives must lead to the quest not being generated for other users anymore. For example, how to tag that a shop has inded no website (for a hypothetical quest that asks for that)? There is no accepted tag for that, at least currently. If the user's answer leads to nothing being tagged, it means that technically the quest cannot be solved - the next user will be asked the same question. 
+### General guidelines
+- 🚧 **Established tags only**: No new or unestablished tags should be introduced through StreetComplete. Establishing tags must remain a community process and not be dictated by software implementation. 
+- 🤷 **Useful purpose**: Especially for tags that are not that well established yet - they should have some application. As by the design of OpenStreetMap, there are countless things that *could* be collected, such as the color of the cycleway, the brightness of street lamps, etc. and sometimes things like these are even documented on the wiki (because it is a wiki, obviously). That does not mean that it makes sense to collect this information (in this app).
+- 🕓 **Effort vs impact**: Consider if it is worth the effort when compared to the impact the quest would have. For how many elements would this quest type apply? This point is especially valid if you don't plan to implement a quest suggestion yourself through a PR. A quest to determine the type of building applies to 200 million elements while i.e. a quest to determine what a vending machine is selling applies to less than 1000 elements. 
 
-Sometimes, due to the nature of how things are tagged in OSM, it is unfortunately simply not possible to fulfill this. 
- 
 ### Finally, think about the users
-- No knowledge about OpenStreetMap or any other background knowledge must be necessary
-- Users are out and about and impatient. Input must be able to be straightforward, clear and quick
-- The information the users are supposed to collect must be actually easily accessible to the users
-- Don't bore the users. A quest which is to be answered in most cases with the same (yes-no) answer is not a good quest. I.e. asking for any road which vehicles are allowed on it, is silly.
+- 🤔 **No unanswerable quests**: All generated quests need to be actually answerable (no false-positives). This means that any answer given by the user must result in something being tagged. For example, a quest that asks for the website of a place must be able to tag the element somehow if the user answers that the place has no website - otherwise, the next user will be asked the same question. Sometimes, due to the nature of how things are tagged in OSM (such as the one given in the example) it is unfortunately simply not possible to fulfill this.
+- 👨‍💻 **Users are no experts**: No knowledge about OpenStreetMap or any other background knowledge must be necessary
+- 🐿️ **Easy answer**: Users are out and about and impatient. Quick, straightforward and clear answer must be possible
+- 🕵️ **Publicly accessible**: The information the users are supposed to collect must be easily accessible from the outside. Users should not get into trouble. I.e. users will not be able to answer reliably if a building has a basement or not.
+- 💤 **No spam**: It must be possible to determine whether the quest should reasonably be asked. A quest which is to be answered in 99% of the time with the same answer is not a good quest, don't bore the users. I.e. asking for any road if it is a one-way road, is silly, because the vast majority of all roads will not be one-ways. 
 
 ## 2. Think and write down how to generate the quests
 
