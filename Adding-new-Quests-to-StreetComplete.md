@@ -15,8 +15,8 @@ Do you have an idea for a new quest? Read this!
 ### Finally, think about the users
 - 🤔 **No unanswerable quests**: All generated quests need to be actually answerable (no false-positives). This means that any answer given by the user must result in something being tagged. For example, a quest that asks for the website of a place must be able to tag the element somehow if the user answers that the place has no website - otherwise, the next user will be asked the same question. Sometimes, due to the nature of how things are tagged in OSM (such as the one given in the example) it is unfortunately simply not possible to fulfill this.
 - 👨‍💻 **Users are no experts**: No knowledge about OpenStreetMap or any other background knowledge must be necessary
-- 🐿️ **Easy answer**: Users are out and about and impatient. Quick, straightforward and clear answer must be possible
-- 🕵️ **Publicly accessible**: The information the users are supposed to collect must be easily accessible from the outside. Users should not get into trouble. I.e. users will not be able to answer reliably if a building has a basement or not.
+- 🐿️ **Easy answer**: Users are out and about and impatient. A quick, straightforward and clear answer must be possible
+- 🕵️ **Publicly accessible**: The information the users are supposed to collect must be easily accessible from the outside, don't lead users into trouble. I.e. users will not be able to answer reliably if a building has a basement or not, if a restaurant has toilets or not etc. without entering it.
 - 💤 **No spam**: It must be possible to determine whether the quest should reasonably be asked. A quest which is to be answered in 99% of the time with the same answer is not a good quest, don't bore the users. I.e. asking for any road if it is a one-way road, is silly, because the vast majority of all roads will not be one-ways. 
 
 ## 2. Think and write down how to generate the quests
