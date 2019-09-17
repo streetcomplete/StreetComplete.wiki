@@ -6,7 +6,7 @@ Consider the following:
 
 ### Limitations of StreetComplete
 - 🌟 Only existing elements can be extended, no elements can be added or removed.
-- ✂️ The geometry of elements cannot be changed, i.e. it is not possible to split a way (currently)
+- ✂️ The geometry of elements cannot be changed (except splitting up ways)
 - 🏷️ So, basically: Only tags can be edited
 
 ### General guidelines
